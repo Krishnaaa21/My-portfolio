@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+  <nav id="desktop-nav">
+    <div class="logo">Krishnveni</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">Krishnaveni.P</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+  <section id="profile">
+    <div class="section__pic-container">
+      <img src="./assets/profile-pic-2-my.png" alt="Maaz profile pic" />
+    </div>
+    <div class="section__text">
+      <p class="section_text_p1">Hello, I'm</p>
+      <h1 class="title">Krishnaveni.P</h1>
+      <p class="section_text_p2">python developer</p>
+      <div class="btn-container">
+        <button class="btn btn-color-2" onclick="window.open(' ./assets/Resume.pdf ')">
+          Download CV
+        </button>
+        <button class="btn btn-color-1" onclick="location.href= './#contact' ">
+          Contact Info
+        </button>
+      </div>
+      <div id="socials-container">
+        <img src="assets/linkedin.png" alt="My LinkedIn Profile" class="icon"
+          onclick="location.href='https://www.linkedin.com/in/krishnaveni-p-406649300?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'" />
+
+        <img src="assets/github.png" alt="My Github Profile" class="icon"
+          onclick="location.href='https://github.com/Krishnaaa21/myrepo1'" />
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <p class="section_text_p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img src="./assets/about-pic_my.png" alt="Profile picture" class="about-pic" />
+      </div>
+      <div class="about-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
+            <h3>Experience</h3>
+            <p>IT 3rd Year <br />Student</p>
+          </div>
+          <div class="details-container">
+            <img src="./assets/education.png" alt="Education icon" class="icon" />
+            <h3>Education</h3>
+            <p>Dhirajlal gandhi college of technology<br />From AICTE</p>
+          </div>
+        </div>
+        <div class="text-container">
+          <p>
+            I am a student studying for a Bachelor of Technology in Information Technology at 
+           Dhirajlal Gandhi College Of Technology in salem. I have always been interested in technology and
+            enjoy learning how to program. I know programming languages like C and python. Recently, I started learning web
+            development, working with HTML, CSS, and JavaScript. I also use tools like Git, GitHub, VS Code, and Sublime
+            Text, which help me write and manage my code better.
+            <br> <br>
+            I have always been curious about how things work, especially in technology. This curiosity drives me to keep
+            learning and applying my knowledge to real-world problems. I am passionate about growing my skills in
+            Information Technology and aim to use what I learn to make a positive difference. I am
+            committed to continuing my education and look forward to using my skills to solve problems and help others.
+          </p>
+        </div>
+      </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
+  </section>
+  <section id="experience">
+    <p class="section_text_p1">Explore My </p>
+    <h1 class="title">Experience</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container">
+          <h2 class="experience-sub-title">Frontend Development</h2>
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>HTML</h3>
+                <P>Experienced</P>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>CSS</h3>
+                <P>Experienced</P>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>JavaScript</h3>
+                <P>Basic</P>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>python</h3>
+                <P>Intermediate</P>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>C </h3>
+                <P>Intermediate</P>
+              </div>
+            </article>
+            
+          </div>
+        </div>
+
+        <div class="details-container">
+          <h2 class="experience-sub-title">Tools </h2>
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>VS CODE</h3>
+                <P>21 Extensions</P>
+              </div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>Sublime Text</h3>
+                <P>2 Packages</P>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="experience 
+                icon" class="icon">
+              <div>
+                <h3>Git</h3>
+                <P>Intermediate</P>
+              </div>
+            </article>
+
+          </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+  </section>
+  <section id="projects">
+    
+  </section>
+    <p class="section_text_p1">Take a Look at</p>
+    <h1 class="title">My Projects</h1>
+    <div class="projects-container">
+
+        <div class="project-card">
+            <img src="./assets/tancam-hackathon.jpg" alt="Tancam Hackathon" class="project-img" />
+            <div class="project-details">
+                <h3>Tancam Hackathon</h3>
+                <p>
+                    Participated in the prestigious Tancam Hackathon where my team and I developed an AI-based solution to 
+                    optimize traffic management systems. This project involved building a web app using Python and TensorFlow to 
+                    analyze traffic patterns in real-time.
+                </p>
+                <button class="btn btn-color-1" onclick="location.href='https://www.examplelink.com'">View Project</button>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="./assets/smart-india-hackathon.jpg" alt="Smart India Hackathon" class="project-img" />
+            <div class="project-details">
+                <h3>Smart India Hackathon</h3>
+                <p>
+                    Contributed to the Smart India Hackathon, solving real-world problems by creating a mobile app that uses 
+                    machine learning for predicting crop yields based on environmental data. This project involved working with 
+                    Python, Flask, and AWS services.
+                </p>
+                <button class="btn btn-color-1" onclick="location.href='https://www.examplelink.com'">View Project</button>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="./assets/ppt-presentation.jpg" alt="PPT Presentation" class="project-img" />
+            <div class="project-details">
+                <h3>PPT Presentation</h3>
+                <p>
+                    Delivered a technical presentation on 'The Future of AI in Education' at a national-level seminar. The presentation 
+                    highlighted cutting-edge AI technologies and their potential applications in modern education systems.
+                </p>
+                <button class="btn btn-color-1" onclick="location.href='https://www.examplelink.com'">View Presentation</button>
+            </div>
+        </div>
+
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+</section>
+        
+  
+    </section>
+  <section id="contact">
+    <p class="section_text_p1">Get In touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon">
+        <p><a href="mailto:abumaaz2004@gmail.com">abumaaz2004@gmail.com</a></p>
+      </div>
+      <div class="contact-info-container">
+        <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact icon">
+        <p><a href="https://www.linkedin.com/in/abu-maaz-/">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p>Copyright &#169; 2024 Abu Maaz.  All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
